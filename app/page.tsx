@@ -241,11 +241,11 @@ export default function Home() {
                className="mb-10 w-full space-y-4 text-left text-base leading-relaxed text-gray-600 dark:text-gray-400 sm:text-lg md:text-xl"
             >
               <p>
-                Web3 and Bitcoin developer. Bitshala Fellow and nostream maintainer.
+                Full-stack and Web3 developer. Bitshala Fellow and nostream maintainer.
               </p>
               <p>
                 I build open, permissionless systems that give people back control of their money and their data.
-                <b className="text-gray-900 dark:text-white"> My work runs across Bitcoin, Lightning and Nostr, from relay internals to protocol-level code. </b>
+                <b className="text-gray-900 dark:text-white"> I build full-stack products end to end, from React and Next.js front ends to Node.js, Go and Rust back ends with PostgreSQL and Redis, and my Web3 work runs across Bitcoin, Lightning and Nostr. </b>
               </p>
             </motion.div>
 
@@ -296,7 +296,7 @@ export default function Home() {
                   preview={
                     <>
                       <p>Duration: Apr 2026 to present · Remote</p>
-                      <p>I build protocol features and fix production bugs in nostream, a Nostr relay running on Node.js, PostgreSQL and Redis. I&apos;ve merged 38 pull requests.</p>
+                      <p>I build protocol features and fix production bugs in nostream, a Nostr relay running on Node.js, PostgreSQL and Redis. I&apos;ve merged 100+ pull requests.</p>
                       <p>NIP-77 (negentropy set reconciliation): built the reconciliation core, the NEG-OPEN, NEG-MSG and NEG-CLOSE wire protocol, and the NIP-11 advertisement with admin console settings.</p>
                       <p>Data vending machines (NIP-90 and NIP-89): built the worker registry and process topology, job persistence with its migration and repository, request handling, dispatch of pending jobs to worker processes, and handler recommendation events.</p>
                     </>
@@ -345,7 +345,7 @@ export default function Home() {
                   title="Nostr and Bitcoin infrastructure"
                   role="nostream & ContextVM"
                 >
-                  <p>Active contributor to nostream (38 merged PRs) and to ContextVM (relatr-web and docs, 8 merged PRs), which builds on Nostr. My work covers protocol features, integration tests, tooling migrations and production bug fixes.</p>
+                  <p>Active contributor to nostream (100+ merged PRs) and to ContextVM (relatr-web and docs, 8 merged PRs), which builds on Nostr. My work covers protocol features, integration tests, tooling migrations and production bug fixes.</p>
                 </ExperienceItem>
 
                 <ExperienceItem

@@ -12,7 +12,7 @@ const dmSans = DM_Sans({
 
 export const metadata: Metadata = {
   title: "Priyanshu Bharti",
-  description: "Priyanshu Bharti — Web3 and Bitcoin developer, Bitshala Fellow, and Nostream maintainer.",
+  description: "Priyanshu Bharti — Full-stack and Web3 developer, Bitshala Fellow, and Nostream maintainer.",
 };
 
 export default function RootLayout({

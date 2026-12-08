@@ -3,9 +3,9 @@ export const getMarkdownContent = (time: string) => `# Priyanshu Bharti
 
 ## About
 
-Web3 and Bitcoin developer. Bitshala Fellow and nostream maintainer.
+Full-stack and Web3 developer. Bitshala Fellow and nostream maintainer.
 
-I build open, permissionless systems that give people back control of their money and their data. My work runs across Bitcoin, Lightning and Nostr, from relay internals to protocol-level code.
+I build open, permissionless systems that give people back control of their money and their data. I build full-stack products end to end, from React and Next.js front ends to Node.js, Go and Rust back ends with PostgreSQL and Redis, and my Web3 work runs across Bitcoin, Lightning and Nostr.
 
 ## Experience
 
@@ -15,7 +15,7 @@ Maintainer of nostream, a widely used Nostr relay written in TypeScript with ove
 
 ### nostream
 **Software Engineer (Internship)**, Apr 2026 to present · Remote
-I build protocol features and fix production bugs in nostream, a Nostr relay running on Node.js, PostgreSQL and Redis. I've merged 38 pull requests.
+I build protocol features and fix production bugs in nostream, a Nostr relay running on Node.js, PostgreSQL and Redis. I've merged 100+ pull requests.
 NIP-77 (negentropy set reconciliation): built the reconciliation core, the NEG-OPEN, NEG-MSG and NEG-CLOSE wire protocol, and the NIP-11 advertisement with admin console settings.
 Data vending machines (NIP-90 and NIP-89): built the worker registry and process topology, job persistence with its migration and repository, request handling, dispatch of pending jobs to worker processes, and handler recommendation events.
 Spam and abuse resistance: built a web-of-trust graph service based on NIP-02 follow distance, adaptive proof-of-work that scales with relay load, and proof-of-work reductions for accounts close in the trust graph. Added trust-weighted NIP-56 reports and hiding of events that match an actionable report.
@@ -39,7 +39,7 @@ Contributed to nostream through the Summer of Bitcoin 2026 program. Worked in th
 ## Open Source Contributions
 
 ### Nostr and Bitcoin infrastructure
-Active contributor to nostream (38 merged PRs) and to ContextVM (relatr-web and docs, 8 merged PRs), which builds on Nostr. My work covers protocol features, integration tests, tooling migrations and production bug fixes.
+Active contributor to nostream (100+ merged PRs) and to ContextVM (relatr-web and docs, 8 merged PRs), which builds on Nostr. My work covers protocol features, integration tests, tooling migrations and production bug fixes.
 
 ### Cloud-native open source
 Merged contributions to KubeEdge (11 PRs, plus 3 on its website), Apicurio Registry (11), Flatcar (10), Talawa Admin (6), WasmEdge (4), Microcks CLI (2), Meshery (1) and KubeSlice Controller (1). Open PRs are in progress on KubeEdge (15), KubeSlice, Kmesh, Harbor CLI and tscircuit.

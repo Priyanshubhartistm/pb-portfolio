@@ -3,9 +3,9 @@ export const getMarkdownContent = (time: string) => `# Priyanshu Bharti
 
 ## About
 
-Web3 and Bitcoin developer. Bitshala Fellow and nostream maintainer.
+Full-stack and Web3 developer. Bitshala Fellow and nostream maintainer.
 
-I build open, permissionless systems that give people back control of their money and their data. My work runs across Bitcoin, Lightning and Nostr, from relay internals to protocol-level code.
+I build open, permissionless systems that give people back control of their money and their data. I build full-stack products end to end, from React and Next.js front ends to Node.js, Go and Rust back ends with PostgreSQL and Redis, and my Web3 work runs across Bitcoin, Lightning and Nostr.
 
 ## Experience
 

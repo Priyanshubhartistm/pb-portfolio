@@ -241,11 +241,11 @@ export default function Home() {
                className="mb-10 w-full space-y-4 text-left text-base leading-relaxed text-gray-600 dark:text-gray-400 sm:text-lg md:text-xl"
             >
               <p>
-                Web3 and Bitcoin developer. Bitshala Fellow and nostream maintainer.
+                Full-stack and Web3 developer. Bitshala Fellow and nostream maintainer.
               </p>
               <p>
                 I build open, permissionless systems that give people back control of their money and their data.
-                <b className="text-gray-900 dark:text-white"> My work runs across Bitcoin, Lightning and Nostr, from relay internals to protocol-level code. </b>
+                <b className="text-gray-900 dark:text-white"> I build full-stack products end to end, from React and Next.js front ends to Node.js, Go and Rust back ends with PostgreSQL and Redis, and my Web3 work runs across Bitcoin, Lightning and Nostr. </b>
               </p>
             </motion.div>
 

@@ -15,7 +15,7 @@ Maintainer of nostream, a widely used Nostr relay written in TypeScript with ove
 
 ### nostream
 **Software Engineer (Internship)**, Apr 2026 to present · Remote
-I build protocol features and fix production bugs in nostream, a Nostr relay running on Node.js, PostgreSQL and Redis. I've merged 38 pull requests.
+I build protocol features and fix production bugs in nostream, a Nostr relay running on Node.js, PostgreSQL and Redis. I've merged 100+ pull requests.
 NIP-77 (negentropy set reconciliation): built the reconciliation core, the NEG-OPEN, NEG-MSG and NEG-CLOSE wire protocol, and the NIP-11 advertisement with admin console settings.
 Data vending machines (NIP-90 and NIP-89): built the worker registry and process topology, job persistence with its migration and repository, request handling, dispatch of pending jobs to worker processes, and handler recommendation events.
 Spam and abuse resistance: built a web-of-trust graph service based on NIP-02 follow distance, adaptive proof-of-work that scales with relay load, and proof-of-work reductions for accounts close in the trust graph. Added trust-weighted NIP-56 reports and hiding of events that match an actionable report.

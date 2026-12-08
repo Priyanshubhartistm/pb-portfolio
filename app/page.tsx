@@ -296,7 +296,7 @@ export default function Home() {
                   preview={
                     <>
                       <p>Duration: Apr 2026 to present · Remote</p>
-                      <p>I build protocol features and fix production bugs in nostream, a Nostr relay running on Node.js, PostgreSQL and Redis. I&apos;ve merged 38 pull requests.</p>
+                      <p>I build protocol features and fix production bugs in nostream, a Nostr relay running on Node.js, PostgreSQL and Redis. I&apos;ve merged 100+ pull requests.</p>
                       <p>NIP-77 (negentropy set reconciliation): built the reconciliation core, the NEG-OPEN, NEG-MSG and NEG-CLOSE wire protocol, and the NIP-11 advertisement with admin console settings.</p>
                       <p>Data vending machines (NIP-90 and NIP-89): built the worker registry and process topology, job persistence with its migration and repository, request handling, dispatch of pending jobs to worker processes, and handler recommendation events.</p>
                     </>

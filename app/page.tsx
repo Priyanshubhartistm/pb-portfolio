@@ -345,7 +345,7 @@ export default function Home() {
                   title="Nostr and Bitcoin infrastructure"
                   role="nostream & ContextVM"
                 >
-                  <p>Active contributor to nostream (38 merged PRs) and to ContextVM (relatr-web and docs, 8 merged PRs), which builds on Nostr. My work covers protocol features, integration tests, tooling migrations and production bug fixes.</p>
+                  <p>Active contributor to nostream (100+ merged PRs) and to ContextVM (relatr-web and docs, 8 merged PRs), which builds on Nostr. My work covers protocol features, integration tests, tooling migrations and production bug fixes.</p>
                 </ExperienceItem>
 
                 <ExperienceItem

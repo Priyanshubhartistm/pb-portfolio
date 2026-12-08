@@ -39,7 +39,7 @@ Contributed to nostream through the Summer of Bitcoin 2026 program. Worked in th
 ## Open Source Contributions
 
 ### Nostr and Bitcoin infrastructure
-Active contributor to nostream (38 merged PRs) and to ContextVM (relatr-web and docs, 8 merged PRs), which builds on Nostr. My work covers protocol features, integration tests, tooling migrations and production bug fixes.
+Active contributor to nostream (100+ merged PRs) and to ContextVM (relatr-web and docs, 8 merged PRs), which builds on Nostr. My work covers protocol features, integration tests, tooling migrations and production bug fixes.
 
 ### Cloud-native open source
 Merged contributions to KubeEdge (11 PRs, plus 3 on its website), Apicurio Registry (11), Flatcar (10), Talawa Admin (6), WasmEdge (4), Microcks CLI (2), Meshery (1) and KubeSlice Controller (1). Open PRs are in progress on KubeEdge (15), KubeSlice, Kmesh, Harbor CLI and tscircuit.
